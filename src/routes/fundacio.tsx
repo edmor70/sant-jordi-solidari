@@ -9,7 +9,7 @@ export const Route = createFileRoute("/fundacio")({ head: () => seoHead("foundat
 
 function Foundation() {
   usePageSeo("foundation");
-  const { t } = useI18n();
+  const { t, lang } = useI18n();
   const f = t.foundation;
   return (
     <>
@@ -19,7 +19,7 @@ function Foundation() {
       <section className="container-page mt-12 grid gap-10 md:grid-cols-[1.4fr_1fr]">
         <blockquote className="font-display text-2xl leading-snug md:text-3xl">{t.imported.tradition} {t.imported.impactBody}</blockquote>
         <div className="space-y-5">
-          <a href={CAMPAIGN.foundationUrl} target="_blank" rel="noopener noreferrer" className="btn btn-outline">{f.know} <ExternalLink className="h-4 w-4" aria-hidden /></a>
+          <a href={CAMPAIGN.foundationUrl[lang]} target="_blank" rel="noopener noreferrer" className="btn btn-outline">{f.know} <ExternalLink className="h-4 w-4" aria-hidden /></a>
         </div>
       </section>
       <div className="container-page mt-12"><QuoteCTA /></div>

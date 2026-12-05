@@ -11,12 +11,12 @@ export const SEO = {
     es: { title: "Acceso del equipo · Sant Jordi Solidari Barcelona", description: "Acceso privado para el equipo de Sant Jordi Solidari Barcelona." },
   },
   collaboration: {
-    ca: { title: "Col·laboració solidària · Sant Jordi Solidari Barcelona", description: "El nostre compromís solidari amb la Fundació Josep Carreras: aportacions i transparència." },
-    es: { title: "Colaboración solidaria · Sant Jordi Solidari Barcelona", description: "Nuestro compromiso solidario con la Fundación Josep Carreras: aportaciones y transparencia." },
+    ca: { title: "Col·laboració solidària · Sant Jordi Solidari Barcelona", description: "El nostre compromís solidari amb la Fundació Josep Carreras contra la Leucèmia: aportacions i transparència." },
+    es: { title: "Colaboración solidaria · Sant Jordi Solidari Barcelona", description: "Nuestro compromiso solidario con la Fundació Josep Carreras contra la Leucèmia: aportaciones y transparencia." },
   },
   impact: {
     ca: { title: "Donem 0,20 € per rosa · Sant Jordi Solidari Barcelona", description: "Consulta la donació de 0,20 € per rosa comprada i la taula d'aportacions a la Fundació Josep Carreras contra la Leucèmia." },
-    es: { title: "Donamos 0,20 € por rosa · Sant Jordi Solidari Barcelona", description: "Consulta la donación de 0,20 € por rosa comprada y la tabla de aportaciones a la Fundación Josep Carreras contra la Leucemia." },
+    es: { title: "Donamos 0,20 € por rosa · Sant Jordi Solidari Barcelona", description: "Consulta la donación de 0,20 € por rosa comprada y la tabla de aportaciones a la Fundació Josep Carreras contra la Leucèmia." },
   },
   certificates: {
     ca: { title: "Certificats de col·laboració · Sant Jordi Solidari Barcelona", description: "Documentació i compromís de transparència de la campanya solidària." },
@@ -35,20 +35,20 @@ export const SEO = {
     es: { title: "Quiénes somos · Sant Jordi Solidari Barcelona", description: "Una iniciativa de estudiantes de Barcelona que lleva rosas solidarias a empresas por Sant Jordi." },
   },
   products: {
-    ca: { title: "Roses i punts de llibre · Sant Jordi Solidari Barcelona", description: "Rosa solidària de Sant Jordi preparada individualment, amb preus i condicions, i punt de llibre de la Fundació Josep Carreras que es compra a la botiga de la Fundació." },
-    es: { title: "Rosas y puntos de libro · Sant Jordi Solidari Barcelona", description: "Rosa solidaria de Sant Jordi preparada individualmente, con precios y condiciones, y punto de libro de la Fundació Josep Carreras que se compra en la tienda de la Fundación." },
+    ca: { title: "Roses i punts de llibre · Sant Jordi Solidari Barcelona", description: "Rosa solidària de Sant Jordi preparada individualment, amb preus i condicions, i punt de llibre de la Fundació Josep Carreras contra la Leucèmia que es compra a la botiga de la Fundació." },
+    es: { title: "Rosas y puntos de libro · Sant Jordi Solidari Barcelona", description: "Rosa solidaria de Sant Jordi preparada individualmente, con precios y condiciones, y punto de libro de la Fundació Josep Carreras contra la Leucèmia que se compra en la tienda de la Fundación." },
   },
   diada: {
     ca: { title: "La Diada de Sant Jordi a la teva empresa · Sant Jordi Solidari", description: "La tradició del 23 d'abril i com celebrar Sant Jordi a l'empresa amb una rosa solidària, fins i tot a diverses seus." },
     es: { title: "La Diada de Sant Jordi en tu empresa · Sant Jordi Solidari", description: "La tradición del 23 de abril y cómo celebrar Sant Jordi en la empresa con una rosa solidaria, incluso en varias sedes." },
   },
   foundation: {
-    ca: { title: "Fundació Josep Carreras · Sant Jordi Solidari Barcelona", description: "Col·laborem amb la Fundació Josep Carreras contra la Leucèmia: recerca, REDMO, experiència del pacient i pisos d'acollida." },
-    es: { title: "Fundación Josep Carreras · Sant Jordi Solidari Barcelona", description: "Colaboramos con la Fundació Josep Carreras contra la Leucèmia: investigación, REDMO, experiencia del paciente y alojamientos." },
+    ca: { title: "Fundació Josep Carreras contra la Leucèmia · Sant Jordi Solidari Barcelona", description: "Col·laborem amb la Fundació Josep Carreras contra la Leucèmia: recerca, REDMO, experiència del pacient i pisos d'acollida." },
+    es: { title: "Fundació Josep Carreras contra la Leucèmia · Sant Jordi Solidari Barcelona", description: "Colaboramos con la Fundació Josep Carreras contra la Leucèmia: investigación, REDMO, experiencia del paciente y alojamientos." },
   },
   letter: {
-    ca: { title: "Carta de suport de la Fundació Josep Carreras · Sant Jordi Solidari", description: "Carta de la Fundació Josep Carreras contra la Leucèmia de suport a la campanya de roses solidàries de Sant Jordi 2027." },
-    es: { title: "Carta de apoyo de la Fundació Josep Carreras · Sant Jordi Solidari", description: "Carta de la Fundació Josep Carreras contra la Leucèmia de apoyo a la campaña de rosas solidarias de Sant Jordi 2027." },
+    ca: { title: "Carta de suport de la Fundació Josep Carreras contra la Leucèmia · Sant Jordi Solidari", description: "Carta de la Fundació Josep Carreras contra la Leucèmia de suport a la campanya de roses solidàries de Sant Jordi 2027." },
+    es: { title: "Carta de apoyo de la Fundació Josep Carreras contra la Leucèmia · Sant Jordi Solidari", description: "Carta de la Fundació Josep Carreras contra la Leucèmia de apoyo a la campaña de rosas solidarias de Sant Jordi 2027." },
   },
   quote: {
     ca: { title: "Calcula el teu pressupost · Sant Jordi Solidari Barcelona", description: "Calcula un pressupost orientatiu de roses solidàries, amb recollida o entrega a una o diverses adreces." },

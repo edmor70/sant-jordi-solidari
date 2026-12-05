@@ -1,6 +1,7 @@
 import { Link } from "@tanstack/react-router";
 import type { ReactNode } from "react";
 import { useI18n, formatEUR } from "@/lib/i18n";
+import { CAMPAIGN } from "@/lib/campaign";
 import { roseLine } from "@/lib/pricing";
 const colab = "/logo-colaboracio.png";
 
@@ -8,12 +9,31 @@ const colab = "/logo-colaboracio.png";
 export function CatalogHero() {
   const { t, lang } = useI18n();
   const unitGross = roseLine(1).unitGross;
+  const foundationName = t.imported.foundationName;
+  const [heroBefore, heroAfter] = t.imported.heroText.split(foundationName);
   return (
     <section className="container-page pt-7 pb-2 md:pt-12 md:pb-4">
       <p className="eyebrow">{t.common.deliveryDates}</p>
       <span aria-hidden className="senyera-rule mt-3 block" />
       <h1 className="mt-4 max-w-4xl font-display text-[2.05rem] leading-[1.08] sm:text-5xl md:text-[3.4rem]">{t.imported.heroTitle}</h1>
-      <p className="mt-4 max-w-2xl text-[0.98rem] leading-relaxed text-muted-foreground md:text-lg">{t.imported.heroText}</p>
+      <p className="mt-4 max-w-2xl text-[0.98rem] leading-relaxed text-muted-foreground md:text-lg">
+        {heroAfter !== undefined ? (
+          <>
+            {heroBefore}
+            <a
+              href={CAMPAIGN.foundationUrl[lang]}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-medium text-foreground underline underline-offset-4 transition-colors hover:text-primary"
+            >
+              {foundationName}
+            </a>
+            {heroAfter}
+          </>
+        ) : (
+          t.imported.heroText
+        )}
+      </p>
       <p className="mt-5 flex flex-wrap items-baseline gap-x-2 gap-y-1">
         <span className="text-sm font-semibold text-leaf">{t.imported.heroRoses}</span>
         <span aria-hidden className="text-muted-foreground">·</span>

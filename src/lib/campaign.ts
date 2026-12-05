@@ -22,9 +22,9 @@ export const CAMPAIGN = {
     vatValidated: false,
   },
   bookmark: {
-    // Sold directly by the Fundació Josep Carreras in its own shop: we neither sell nor invoice it.
+    // Sold directly by the Fundació Josep Carreras contra la Leucèmia in its own shop: we neither sell nor invoice it.
     shopUrl: "https://tiendafcarreras.org/es/inicio/207-pack-celebracion-marcapaginas",
-    // Product photo from the Fundació Josep Carreras shop (design ceded by Mr. Wonderful).
+    // Product photo from the Fundació Josep Carreras contra la Leucèmia shop (design ceded by Mr. Wonderful).
     photo: bookmarkPhoto,
   },
   shipping: {
@@ -49,7 +49,10 @@ export const CAMPAIGN = {
   maxDestinations: 20,
   maxRosesPerDestination: 5000,
   supplierUrl: "https://www.rosessantjordi.com/",
-  foundationUrl: "https://fcarreras.org/",
+  foundationUrl: {
+    ca: "https://fcarreras.org/ca/",
+    es: "https://fcarreras.org/",
+  },
   // Replace with the copy authorised for public distribution before publishing.
   supportLetter: { url: letter, dateISO: "2026-11-12", publicCopyAuthorized: false },
   // Replace with the authorised photo of the prepared rose and set authorized: true.

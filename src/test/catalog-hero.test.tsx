@@ -33,8 +33,14 @@ describe("Cabecera del catálogo de roses", () => {
     );
 
     expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent(
-      "Aquest Sant Jordi, regaleu roses. Feu costat a la Fundació Josep Carreras.",
+      "Aquest Sant Jordi, regaleu roses. Feu costat a la Fundació Josep Carreras contra la Leucèmia.",
     );
+    const foundationLink = screen.getByRole("link", {
+      name: "Fundació Josep Carreras contra la Leucèmia",
+    });
+    expect(foundationLink.getAttribute("href")).toBe("https://fcarreras.org/ca/");
+    expect(foundationLink.getAttribute("target")).toBe("_blank");
+    expect(foundationLink.getAttribute("rel")).toBe("noopener noreferrer");
     expect(screen.getByText("Roses naturals vermelles")).toBeTruthy();
     expect(price(GROSS_CA)).toBeTruthy();
     expect(screen.getByText(/per unitat/)).toHaveTextContent("IVA inclòs");
@@ -51,8 +57,14 @@ describe("Cabecera del catálogo de roses", () => {
     );
 
     expect(await screen.findByRole("heading", { level: 1, name: /Este Sant Jordi/ })).toHaveTextContent(
-      "Este Sant Jordi, regalad rosas. Apoyad a la Fundació Josep Carreras.",
+      "Este Sant Jordi, regalad rosas. Apoyad a la Fundació Josep Carreras contra la Leucèmia.",
     );
+    const foundationLink = screen.getByRole("link", {
+      name: "Fundació Josep Carreras contra la Leucèmia",
+    });
+    expect(foundationLink.getAttribute("href")).toBe("https://fcarreras.org/");
+    expect(foundationLink.getAttribute("target")).toBe("_blank");
+    expect(foundationLink.getAttribute("rel")).toBe("noopener noreferrer");
     expect(price(GROSS_ES)).toBeTruthy();
     expect(screen.getByText("Rosas naturales rojas")).toBeTruthy();
     expect(screen.getByText(/por unidad/)).toHaveTextContent("IVA incluido");
