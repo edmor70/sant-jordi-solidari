@@ -6,7 +6,7 @@ describe("Public contact and existing campaign rules", () => {
   it('uses the confirmed Passatge fiscal address',()=>{
     expect(CAMPAIGN.company.address.es).toBe('Passatge Maria Llimona, 5, puerta 5, 08019 Barcelona');
   });
-  it('uses the supplied IBAN',()=>expect(CAMPAIGN.payment.iban).toBe('ES61 2100 1841 0102 0059 5239'));
+  it('uses the supplied IBAN',()=>expect(CAMPAIGN.payment.iban).toBe('ES29 0182 3247 2102 0168 2612'));
   it("uses the approved public email without changing internal addressing", () => {
     expect(CAMPAIGN.publicContact.email).toBe("solidaristjordi@gmail.com");
     expect(CAMPAIGN.contactEmail).toBe("solidaristjordi@gmail.com");

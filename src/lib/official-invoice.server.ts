@@ -18,8 +18,12 @@ export async function officialInvoicePdf(d: OfficialDocumentInput, origin: strin
   let tplBytes: ArrayBuffer | Uint8Array;
   try { const { readFile } = await import('node:fs/promises'); const { join } = await import('node:path'); tplBytes = await readFile(join(process.cwd(), 'public', assetUrl.replace(/^\//, ''))); }
   catch { const response = await fetch(new URL(assetUrl, origin)); if (!response.ok) throw new Error('invoice_template_missing'); tplBytes = await response.arrayBuffer(); }
-  const pdf = await PDFDocument.load(tplBytes);
+  const pdf = await PDFDocument.load(new Uint8Array(tplBytes));
   const form = pdf.getForm(), font = await pdf.embedFont(StandardFonts.Helvetica);
+  // Continue the printed IBAN label on the same baseline in all three templates.
+  pdf.getPage(0).drawText(CAMPAIGN.payment.iban, {
+    x: 365 + font.widthOfTextAtSize('IBAN: ', 8), y: 271.89, font, size: 8,
+  });
   const clean = (value: string) => Array.from(value.replace(/[\r\n\t]/g, ' '), c => { try { font.encodeText(c); return c; } catch { return '?'; } }).join('');
   const set = (key: string, value: string) => {
     const field = form.getTextField(key), text = clean(value);

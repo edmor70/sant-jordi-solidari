@@ -43,7 +43,7 @@ export const CAMPAIGN = {
     depositPct: 0.5, // 50 % deposit by transfer (with the order reference) to confirm the reservation
     balanceDeadlineISO: "2027-04-07",
     initialBusinessDays: 3,
-    iban: "ES61 2100 1841 0102 0059 5239",
+    iban: "ES29 0182 3247 2102 0168 2612",
   },
   minRosesPerDestination: 50,
   maxDestinations: 20,
