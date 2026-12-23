@@ -11,7 +11,27 @@ import { defineConfig } from "@lovable.dev/vite-tanstack-config";
 
 export default defineConfig({
   vite: {
-    envPrefix: ["VITE_", "SUPABASE_"],
+    envPrefix: "VITE_",
+    plugins: [
+      {
+        name: "check-public-supabase-config",
+        apply: "build",
+        generateBundle(_options, bundle) {
+          if (this.environment.config.build.ssr) return;
+          const secret = process.env["SUPABASE_SERVICE_ROLE_KEY"];
+          for (const file of Object.values(bundle)) {
+            if (file.type !== "chunk") continue;
+            if (
+              (secret && file.code.includes(secret)) ||
+              /sb_secret_[\w-]{20,}/.test(file.code) ||
+              file.code.includes("SUPABASE_SERVICE_ROLE_KEY")
+            ) {
+              this.error("Private Supabase configuration in client bundle");
+            }
+          }
+        },
+      },
+    ],
   },
   tanstackStart: {
     // Redirect TanStack Start's bundled server entry to src/server.ts (our SSR error wrapper).
