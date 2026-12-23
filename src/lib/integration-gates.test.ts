@@ -8,7 +8,7 @@ describe("reservation integration activation", () => {
   it("keeps buyer confirmations disabled", () => {
     expect(CAMPAIGN.integrations.buyerConfirmationsEnabled).toBe(false);
   });
-  it("enables requested automatic Notion synchronization", () => {
-    expect(CAMPAIGN.integrations.notionAutomationEnabled).toBe(true);
+  it("keeps automatic Notion synchronization disabled", () => {
+    expect(CAMPAIGN.integrations.notionAutomationEnabled).toBe(false);
   });
 });

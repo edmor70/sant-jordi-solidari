@@ -8,12 +8,19 @@ const bookmarkPhoto = "/punt-llibre-producte.jpg";
 const roseIllustrative = "/rosa-ilustrativa.jpg";
 
 export const CAMPAIGN = {
-  integrations: { reservationEmailsEnabled: true, buyerConfirmationsEnabled: true, notionAutomationEnabled: false },
+  integrations: {
+    reservationEmailsEnabled: true,
+    buyerConfirmationsEnabled: false,
+    notionAutomationEnabled: false,
+  },
   year: 2027,
   donation: {
     perRose: 0.2,
     profitShare: 0.12,
-    tableQuantities: [50, 100, 150, 200, 250, 300, 400, 500, 600, 700, 800, 900, 1000, 1500, 2000, 2500, 3000, 3500, 4000, 4500, 5000, 5500, 6000, 6500, 7000, 7500, 8000, 8500, 9000, 9500, 10000],
+    tableQuantities: [
+      50, 100, 150, 200, 250, 300, 400, 500, 600, 700, 800, 900, 1000, 1500, 2000, 2500, 3000, 3500,
+      4000, 4500, 5000, 5500, 6000, 6500, 7000, 7500, 8000, 8500, 9000, 9500, 10000,
+    ],
   },
   dateISO: "2027-04-23",
   rose: {
@@ -57,7 +64,11 @@ export const CAMPAIGN = {
   supportLetter: { url: letter, dateISO: "2026-11-12", publicCopyAuthorized: false },
   // Replace with the authorised photo of the prepared rose and set authorized: true.
   roseImage: { src: roseIllustrative, authorized: false },
-  publicContact: { email: "solidaristjordi@gmail.com", phone: "+34 665 820 657", phoneHref: "+34665820657" },
+  publicContact: {
+    email: "solidaristjordi@gmail.com",
+    phone: "+34 665 820 657",
+    phoneHref: "+34665820657",
+  },
   contactEmail: "solidaristjordi@gmail.com",
   company: {
     name: "SANT JORDI SOLIDARI BARCELONA, S.L.",
